@@ -1,0 +1,14 @@
+postgres_data/
+.git/
+.gitignore
+README.md
+.env
+docker-compose.override.yml
+Dockerfile.dev
+.air.toml
+tmp/
+bin/
+vendor/
+*.log
+*.tmp
+.dockerignore

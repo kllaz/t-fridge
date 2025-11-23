@@ -1,0 +1,90 @@
+
+:root {
+    --cream: #F8F6F0;
+    --soft-peach: #E8B4A0;
+    --charcoal: #2C2C2C;
+    --yellow: #94801b;
+    --light-yellow: #fff0a8;
+    --color-picker: #000000;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cream);
+    color: var(--charcoal);
+    overflow-x: hidden;
+}
+
+.font-display { font-family: 'Playfair Display', serif; }
+.font-accent { font-family: 'Cormorant Garamond', serif; }
+
+.hero-gradient {
+    background: linear-gradient(135deg, var(--cream) 0%, #F0EDE5 100%);
+}
+
+.card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+a.navigation{
+    color: rgb(146, 146, 146) !important;
+}
+a.navigation:hover{
+    color: rgb(0, 0, 0);
+}
+
+.card-hover:hover {
+    transform: translateY(-8px) rotateX(5deg);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.floating-element {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, var(--yellow), var(--light-yellow));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--yellow), var(--light-yellow));
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(45, 90, 39, 0.3);
+}
+
+.feature-icon {
+    background: linear-gradient(135deg, var(--soft-peach), #F4D1BA);
+}
+
+.recipe-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-blur {
+    backdrop-filter: blur(20px);
+    background: rgba(248, 246, 240, 0.9);
+}
+
+.splide__arrow {
+    background: var(--yellow) !important;
+    opacity: 0.8;
+}
+
+.splide__arrow:hover {
+    opacity: 1;
+}
